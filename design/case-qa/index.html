@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>SurviAGI · 案例问答视觉方案 / Case Q&amp;A concepts</title>
+  <link rel="stylesheet" href="../system-v1/styles/fonts.css">
+  <link rel="stylesheet" href="../system-v1/styles/tokens.css">
+  <link rel="stylesheet" href="preview.css">
+  <script src="preview.js" defer></script>
+</head>
+<body class="ah-root">
+  <header class="review-bar">
+    <div class="identity">
+      <strong>SurviAGI</strong>
+      <span data-en="Design prototype">设计示意</span>
+    </div>
+    <nav aria-label="视觉方案" data-label-en="Visual direction">
+      <button type="button" value="answer" aria-pressed="true" data-en="Answer first">答案优先</button>
+      <button type="button" value="conditions" aria-pressed="false" data-en="Conditions first">条件对照</button>
+      <button type="button" value="evidence" aria-pressed="false" data-en="Evidence first">来源优先</button>
+    </nav>
+    <button type="button" id="language" lang="en" aria-label="Switch to English">EN</button>
+  </header>
+
+  <main data-direction="answer">
+    <header class="hero">
+      <p class="section-label" data-en="Historical material / Legal research">历史材料 / 法律研究</p>
+      <h1 data-en="What does a legal research benchmark tell us about AI?">AI 法律研究评测能说明什么？</h1>
+    </header>
+
+    <section class="result" aria-labelledby="result-title">
+      <h2 id="result-title" data-en="Reported result">报告结果</h2>
+      <p data-en="Vals published a comparison of model runs on a legal research benchmark. The existing record attributes the reported runs to OpenAI.">Vals 发布了法律研究评测的模型运行对照。现有记录注明，所引运行结果由 OpenAI 自行报告。</p>
+    </section>
+
+    <section class="conditions" aria-labelledby="conditions-title">
+      <h2 id="conditions-title" data-en="Scope and human involvement">适用条件与人工参与</h2>
+      <dl>
+        <div>
+          <dt data-en="Task">任务</dt>
+          <dd data-en="Legal research benchmark tasks.">法律研究评测题目。</dd>
+        </div>
+        <div>
+          <dt data-en="Reporting roles">人工角色</dt>
+          <dd data-en="OpenAI reported its runs. Vals published the comparison.">OpenAI 报告运行结果，Vals 发布对照。</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="unknown" aria-labelledby="unknown-title">
+      <h2 id="unknown-title" data-en="What remains unknown">失败与未知</h2>
+      <dl>
+        <div>
+          <dt data-en="Run details">运行细节</dt>
+          <dd data-en="Run settings, human intervention and failed examples are unknown from the available record.">现有记录无法确认运行设置、人工介入程度或失败样本。</dd>
+        </div>
+        <div>
+          <dt data-en="Real-world use">实际应用</dt>
+          <dd data-en="Reliability for a specific jurisdiction or live matter remains unknown.">对特定法域或真实案件的可靠性仍未知。</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="evidence" aria-labelledby="evidence-title">
+      <h2 id="evidence-title" data-en="Source and verification">来源与核对</h2>
+      <p class="evidence-status" data-en="External self-report · No SurviAGI replication">外部自述 · SurviAGI 未复现</p>
+      <p data-en="The original post was unavailable during this design review. The sample uses the existing issue record.">本轮设计核对时原帖不可访问，示例沿用已有 Issue 记录。</p>
+      <a href="https://x.com/ValsAI/status/2100714091845497092" data-en="Vals original post ↗">Vals 原帖 ↗</a>
+      <a href="https://github.com/feyn-machines/surviagi/issues/105" data-en="Issue record ↗">Issue 记录 ↗</a>
+    </section>
+  </main>
+</body>
+</html>
