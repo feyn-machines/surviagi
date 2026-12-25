@@ -62,6 +62,10 @@ The next data layer will connect company adoption, metric snapshots and event ev
 2. Evaluate and calibrate the explicit AI judgment method before treating a score as a production baseline.
 3. Add subsequent real observations and distinguish evidence changes from corrections or method changes. Website integration is a separate later step.
 
+## Public data sources
+
+The [public data pilot](docs/data/public-data-sources-2026-12-24.md) documents how to compare task-level usage, model evaluations, Hong Kong procurement awards and enterprise surveys. It records offline measurements and their limits.
+
 ## First data pilot
 
 The [2026-09-12 collection and simulation report](docs/data/collection-and-simulation-pilot-2026-09-12.md) contains 57 retained official X posts, 30 Reddit posts, 13 event groups, two adopter-confirmation records and a reproducible historical AI estimate. X coverage is partial after a rate limit. Its 13/16 self-designed work groups and 24.3-point result are not the v1 source baseline. V1 now preserves [a16z source groupings and provenance](docs/data/a16z-source-baseline-v1.md); production scores remain empty. The expanded people watchlist (`docs/research/ai-people-x-lists-2026-09-12.md`, local only) is separate from collection activation.
